@@ -12,4 +12,4 @@ Despliegue de Cloudflare Pages con directorio de salida `public`. No utiliza la 
 
 ## Contenido
 
-El teléfono del cartel se ha configurado como +53 5338 2024 (prefijo de Cuba asumido y pendiente de confirmación). La fotografía de la fachada procede del usuario. Las ilustraciones son imágenes generadas y no representan trabajos reales del estudio. No se han supuesto dirección, precios ni horarios. Las tipografías están bajo la licencia OFL, incluida en `public`.
+El teléfono del cartel se ha configurado como +53 5338 2024; la ubicación cubana se basa en la captura de WhatsApp. La fotografía de la fachada procede del usuario. Las ilustraciones son imágenes generadas y no representan trabajos reales del estudio. La dirección, los servicios, los 21 años de experiencia y la franja horaria proceden de la captura de WhatsApp; no se han supuesto días de apertura ni precios. El nombre de Facebook figura como texto hasta verificar el enlace exacto. Las tipografías están bajo la licencia OFL, incluida en `public`.
